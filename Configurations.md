@@ -26,7 +26,7 @@ The default json config for the player leveling system should look like this
     }
 
 ## Formula
-**CustomFormula:** Amount of credits to be accumulated to attain level x
+**CustomFormula:** Amount of credits to be accumulated to attain level x \n
 _Example - "x^2+500", leave nil to use the default exponential formula_
 _i.e. x^PowerFactor_
 
