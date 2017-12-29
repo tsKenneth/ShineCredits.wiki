@@ -1,23 +1,18 @@
 # Config: sc_playerleveling.lua
 ## Formula
-CustomFormula: Amount of credits to be accumulated to attain level x
-      Example - "x^2+500", leave nil to use the default exponential formula
-                i.e. x^PowerFactor
+**CustomFormula:** Amount of credits to be accumulated to attain level x
+_Example - "x^2+500", leave nil to use the default exponential formula i.e. x^PowerFactor_
 
 ## Ranks
-Minimum: The highest Level attainable. Must be a positive integer
+**Minimum:** The highest Level attainable. Must be a positive integer
 
-Maximum: The lowest Level attainable. Must be a positive integer
+**Maximum:** The lowest Level attainable. Must be a positive integer
 
-LevelBadgeNamePrefix: String that precedes the Level number
-      Example - "level" would mean the badge name is "level1"
-                for level 1 badge
-                Leave nil to not use prefixes
+**LevelBadgeNamePrefix:** String that precedes the Level number
+_Example - "level" would mean the badge name is "level1" for level 1 badge leave nil to not use prefixes_
 
-LevelBadgeNameSuffix: String that follows the Level number
-      Example - "level" would mean the badge name is "1level"
-                for level 1 badge
-                Leave nil to not use suffixes
+**LevelBadgeNameSuffix:** String that follows the Level number
+Example - "level" would mean the badge name is "1level" for level 1 badge. leave nil to not use suffixes
 
 CustomRankOrder: Specify the badges used in the order of
       Example - {"heart", "weed", ... , "unicorn"}, where the leftmost
