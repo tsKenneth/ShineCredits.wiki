@@ -1,6 +1,4 @@
-============================================================================
-# sc_playerleveling.lua
-============================================================================
+# Config: sc_playerleveling.lua
 ## Formula
 CustomFormula: Amount of credits to be accumulated to attain level x
       Example - "x^2+500", leave nil to use the default exponential formula
