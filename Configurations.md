@@ -25,9 +25,8 @@ CustomRankOrder: Specify the badges used in the order of
                 Leave nil to use the sequence generated using the parameters
 
 ## Permissions (Only 1 should be set)
+SuspendLevelingForGroup: Specify groups where players in the group are
+      suspended from leveling. Set nil to disable
 
-      SuspendLevelingForGroup: Specify groups where players in the group are
-          suspended from leveling. Set nil to disable
-
-      AllowLevelingForGroup: Specify groups where players in the group are
-          allowed to level. Set nil to disable
+AllowLevelingForGroup: Specify groups where players in the group are
+      allowed to level. Set nil to disable
