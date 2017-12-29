@@ -2,7 +2,7 @@
 ## JSON Settings
 The default json config for the player leveling system should look like this
 
-`PlayerLeveling.Settings =
+> PlayerLeveling.Settings =
 {
     Enabled = true,
     Formula = {
@@ -23,7 +23,7 @@ The default json config for the player leveling system should look like this
     Notifications = {
         LevelChange = "Leveled to %s! (badge will be refreshed when map changes)"
     }
-}`
+}<
 
 ## Formula
 **CustomFormula:** Amount of credits to be accumulated to attain level x
