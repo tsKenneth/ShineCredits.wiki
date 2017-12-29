@@ -21,8 +21,7 @@ The default json config for the player leveling system should look like this
             AllowLevelingForGroup = nil
         },
         Notifications = {
-            LevelChange = "Leveled to %s!" ..
-                " (badge will be refreshed when map changes)"
+            LevelChange = "Leveled to %s! (badge will be refreshed when map changes)"
         }
     }
 
