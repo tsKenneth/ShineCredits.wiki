@@ -37,15 +37,15 @@ _i.e. x^PowerFactor_
 
 **LevelBadgeNamePrefix:** String that precedes the Level number  
 _Example - "level" would mean the badge name is "level1" for level 1 badge_  
-_leave nil to not use prefixes_  
+_Leave nil to not use prefixes_  
 
 **LevelBadgeNameSuffix:** String that follows the Level number  
 Example - "level" would mean the badge name is "1level" for level 1 badge._  
-_leave nil to not use suffixes_  
+_Leave nil to not use suffixes_  
 
-CustomRankOrder: Specify the badges used in the order of  
+**CustomRankOrder:** Specify the badges used in the order of  
 _Example - {"heart", "weed", ... , "unicorn"}, where the leftmost badge is for level 1_  
-_leave nil to use the sequence generated using the parameters_  
+_Leave nil to use the sequence generated using the parameters_  
 
 ## Permissions (Only 1 should be set)
 **SuspendLevelingForGroup:** Specify groups where players in the group are suspended from leveling. Set nil to disable  
