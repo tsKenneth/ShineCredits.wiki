@@ -1,4 +1,31 @@
 # Config: sc_playerleveling.lua
+## JSON Settings
+The default json config for the player leveling system should look like this
+
+`PlayerLeveling.Settings =`
+`{`
+    `Enabled = true,`
+    `Formula = {`
+        `PowerFactor = 1,`
+        `CustomFormula = nil`
+    `},`
+    `Levels = {`
+        `Minimum = 1,`
+        `Maximum = 55,`
+        `LevelBadgeNamePrefix = "level",`
+        `LevelBadgeNameSuffix = nil,`
+        `CustomLevelOrder = nil`
+    `},`
+    `Permissions = {`
+        `SuspendLevelingForGroup = nil,`
+        `AllowLevelingForGroup = nil`
+    `},`
+    `Notifications = {`
+        `LevelChange = "Leveled to %s!" ..`
+            `" (badge will be refreshed when map changes)"`
+    `}`
+`}`
+
 ## Formula
 **CustomFormula:** Amount of credits to be accumulated to attain level x
 _Example - "x^2+500", leave nil to use the default exponential formula_
