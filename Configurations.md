@@ -1,3 +1,6 @@
+#General Notes
+For fields with nil, they will not be shown in the .json file. If you need to specify value in the field, add the field name followed by the value.
+
 # Config: Notification
 ## JSON Settings
 The default json config for the notification system should look like this
@@ -16,8 +19,6 @@ The default json config for the notification system should look like this
 
         }
     }
-
-For fields with nil, they will not be shown in the .json file. If you need to specify value in the field, add the field name followed by the value.
 
 ## Message
 **Default:** The default text to display in any message  
@@ -55,8 +56,6 @@ The default json config for the player leveling system should look like this
             LevelChange = "Leveled to %s! (badge will be refreshed when map changes)"
         }
     }
-
-For fields with nil, they will not be shown in the .json file. If you need to specify value in the field, add the field name followed by the value.
 
 ## Formula
 **CustomFormula:** Amount of credits to be accumulated to attain level x  
