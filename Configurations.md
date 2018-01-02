@@ -1,8 +1,39 @@
-# Config: sc_playerleveling.lua
+# Config: Notification
+## JSON Settings
+The default json config for the notification system should look like this
+
+    Notification =
+    {
+            Enabled = true,
+            Message = {
+                Default = "",
+                MessageRGB = {255,255,255}
+            },
+            Sender = {
+                DefaultName = "[Shine Credits]",
+                NameRGB = {255,20,30}
+            }
+
+        }
+    }
+
+For fields with nil, they will not be shown in the .json file. If you need to specify value in the field, add the field name followed by the value.
+
+## Message
+**Default:** The default text to display in any message  
+
+**MessageRGB:** The default color of any chat message sent (Values are in {Red,Green,Blue})
+
+## Sender
+**DefaultName** The default name of the sender of any chat message sent. Used to identify the mod owner.
+
+**NameRGB:** The default color of the name of the sender (Values are in {Red,Green,Blue})
+
+# Config: Player Leveling
 ## JSON Settings
 The default json config for the player leveling system should look like this
 
-    PlayerLeveling.Settings =
+    PlayerLeveling =
     {
         Enabled = true,
         Formula = {
