@@ -25,6 +25,8 @@ The default json config for the player leveling system should look like this
         }
     }
 
+For fields with nil, they will not be shown in the .json file. If you need to specify value in the field, add the field name followed by the value.
+
 ## Formula
 **CustomFormula:** Amount of credits to be accumulated to attain level x  
 _Example - "x^2+500", leave nil to use the default exponential formula_  
