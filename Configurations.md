@@ -1,4 +1,4 @@
-#General Notes
+# General Notes
 For fields with nil, they will not be shown in the .json file. If you need to specify value in the field, add the field name followed by the value.
 
 # Config: Notification
