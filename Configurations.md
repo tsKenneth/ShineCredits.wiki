@@ -2,7 +2,7 @@
 For fields with nil, they will not be shown in the .json file. If you need to specify value in the field, add the field name followed by the value.
 
 # BaseConfigs
-## JSON Settings
+## JSON File
 The default json configuration for the models used in the mod should look like this
 
     BaseConfigs = {
@@ -18,15 +18,19 @@ The default json configuration for the models used in the mod should look like t
         }
     }
 
-## Badges
+## Descriptions
+** Badges **
 **FileName:** The filename whereby players' badges are mirrored from UserConfig.json and stored.
-
 **MaxBadgeRows:** The maximum number of badge rows.
 
-## Credits
+***
+
+** Credits **
 **FileName:** The filename whereby players' credits are stored.
 
-## Levels
+***
+
+** Levels **
 **FileName:** The filename whereby players' Experience Points (XP) and Levels are stored.
 
 # Config: Notification
