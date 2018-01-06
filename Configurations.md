@@ -170,8 +170,8 @@ The default json config for the player leveling system should look like this
 **XPFormula**  
 * **MaximumAwardedPerRound:** Specify the maximum XP can a player earned in a round. Used for balancing purposes.  
 * **Formula**
-* * **Credits** Indicate if XP should be drawn from players' total credits. Used when XP will be following the formula used to award credits.
-* * **Time**
+* **Credits** Indicate if XP should be drawn from players' total credits. Used when XP will be following the formula used to award credits.
+* **Time**
 
 
 ### Commander
