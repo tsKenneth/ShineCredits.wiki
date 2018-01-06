@@ -34,7 +34,7 @@ The default json configuration for the models used in the mod should look like t
 **FileName:** The filename whereby players' Experience Points (XP) and Levels are stored.
 
 # Config: Notification
-## JSON Settings
+## JSON File
 The default json config for the notification system should look like this
 
     Notification =
@@ -52,47 +52,124 @@ The default json config for the notification system should look like this
         }
     }
 
-## Message
-**Default:** The default text to display in any message  
+## Description
+**Message**  
+* **Default:** The default text to display in any message  
+* **MessageRGB:** The default color of any chat message sent (Values are in {Red,Green,Blue})
 
-**MessageRGB:** The default color of any chat message sent (Values are in {Red,Green,Blue})
+***
 
-## Sender
-**DefaultName** The default name of the sender of any chat message sent. Used to identify the mod owner.
+**Sender**  
+* **DefaultName** The default name of the sender of any chat message sent. Used to identify the mod owner.  
+* **NameRGB:** The default color of the name of the sender (Values are in {Red,Green,Blue})
 
-**NameRGB:** The default color of the name of the sender (Values are in {Red,Green,Blue})
-
-# Config: Player Leveling
-## JSON Settings
+# Config: Leveling
+## JSON File
 The default json config for the player leveling system should look like this
 
-    PlayerLeveling =
-    {
+    Levelling = {
         Enabled = true,
-        Formula = {
-            PowerFactor = 1,
-            CustomFormula = nil
+        ConfigDebug = true,
+        AwardedWhen = {
+            Disconnected = true,
+            MapChange = true,
+            LeaveTeam = true,
+            GameEnds = true
         },
-        Levels = {
-            Minimum = 1,
-            Maximum = 55,
-            LevelBadgeNamePrefix = "level",
-            LevelBadgeNameSuffix = nil,
-            CustomLevelOrder = nil
+        Player = {
+            Enabled = true,
+            XPFormula = {
+                MaximumAwardedPerRound = 500,
+                Formula = {
+                    Credits = false,
+                    Time = {
+                        XPPerMinute = 1
+                    },
+                    Score = {
+                        XPPerScore = 0.1,
+                        XPPerKill = 1,
+                        XPPerAssist = 0.5
+                    },
+                    Multipliers = {
+                        Victory = 1.2
+                    }
+                }
+            },
+            NextLevelFormula = {
+                MaximumLevel = 55,
+                Formula = "x^1"
+            },
+            Badges = {
+                Enabled = true,
+                BadgeRow = 1,
+                BadgesOrder = {
+                    LevelBadgeNamePrefix = "level",
+                    LevelBadgeNameSuffix = "",
+                },
+                CustomBadgesOrder = {}
+            },
+            Notifications = {
+                LevelChange = "Player level increased to level %s!" ..
+                    " (badge will be refreshed when map changes)"
+            }
+        },
+        Commander = {
+            Enabled = true,
+            XPFormula = {
+                MaximumAwardedPerRound = 5,
+                Formula = {
+                    Credits = false,
+                    Time = {
+                        XPPerMinute = 1
+                    },
+                    Multipliers = {
+                        Victory = 1.2
+                    }
+                }
+            },
+            NextLevelFormula = {
+                MaximumLevel = 5,
+                Formula = "x^1"
+            },
+            Badges = {
+                Enabled = true,
+                BadgeRow = 2,
+                BadgesOrder = {
+                    LevelBadgeNamePrefix = "",
+                    LevelBadgeNameSuffix = "",
+                },
+                CustomBadgesOrder = {"bay_supporter","bay_silver",
+                    "bay_red","bay_platinum","bay_gold"}
+            },
+            Notifications = {
+                LevelChange = "Commander level increased to level %s!" ..
+                    " (badge will be refreshed when map changes)"
+            }
         },
         Permissions = {
-            SuspendLevelingForGroup = nil,
-            AllowLevelingForGroup = nil
+            SuspendLevelingForGroups = {}
         },
-        Notifications = {
-            LevelChange = "Leveled to %s! (badge will be refreshed when map changes)"
+        Commands = {
+            SetXP = {Console  = "sh_setxp", Chat = "setxp"},
+            ViewXP = {Console  = "sh_viewxp", Chat = "viewxp"},
+            AddXP = {Console  = "sh_addxp", Chat = "addxp"}
         }
     }
 
-## Formula
-**CustomFormula:** Amount of credits to be accumulated to attain level x  
-_Example - "x^2+500", leave nil to use the default exponential formula_  
-_i.e. x^PowerFactor_
+## Description
+### General
+**ConfigDebug:** Specify if configuration file should be checked prior to initialisation. Set false for increased performance  
+**AwardedWhen:**  
+* **Disconnected:** Specify if players who disconnect mid-game will be awarded credits  
+* **MapChange:** Specify if players in playing teams will be awarded credits when map changes  
+* **LeaveTeam:** Specify if players who leaves the playing teams will be awarded credits  
+* **GameEnds:** Specify if players in playing teams will be awarded credits when game ends. This should always be true.  
+
+### Player
+
+### Commander
+
+
 
 ## Ranks
 **Minimum:** The highest Level attainable. Must be a positive integer  
