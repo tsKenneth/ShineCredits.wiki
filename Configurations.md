@@ -19,18 +19,18 @@ The default json configuration for the models used in the mod should look like t
     }
 
 ## Descriptions
-** Badges **
+**Badges**  
 **FileName:** The filename whereby players' badges are mirrored from UserConfig.json and stored.
 **MaxBadgeRows:** The maximum number of badge rows.
 
 ***
 
-** Credits **
+**Credits**  
 **FileName:** The filename whereby players' credits are stored.
 
 ***
 
-** Levels **
+**Levels**  
 **FileName:** The filename whereby players' Experience Points (XP) and Levels are stored.
 
 # Config: Notification
