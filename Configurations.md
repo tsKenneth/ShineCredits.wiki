@@ -1,6 +1,33 @@
 # General Notes
 For fields with nil, they will not be shown in the .json file. If you need to specify value in the field, add the field name followed by the value.
 
+# BaseConfigs
+## JSON Settings
+The default json configuration for the models used in the mod should look like this
+    BaseConfigs = {
+        Badges = {
+            FileName = "ShineCredits_PlayerBadges.json",
+            MaxBadgeRows = 8
+        },
+        Credits = {
+            FileName = "ShineCredits_PlayerCredits.json"
+        },
+        Levels = {
+            FileName = "ShineCredits_PlayerLevels.json"
+        }
+    }
+
+## Badges
+**FileName:** The filename whereby players' badges are mirrored from UserConfig.json and stored.
+
+**MaxBadgeRows:** The maximum number of badge rows.
+
+## Credits
+**FileName:** The filename whereby players' credits are stored.
+
+## Levels
+**FileName:** The filename whereby players' Experience Points (XP) and Levels are stored.
+
 # Config: Notification
 ## JSON Settings
 The default json config for the notification system should look like this
