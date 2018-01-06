@@ -20,18 +20,18 @@ The default json configuration for the models used in the mod should look like t
 
 ## Descriptions
 **Badges**  
-**FileName:** The filename whereby players' badges are mirrored from UserConfig.json and stored.
-**MaxBadgeRows:** The maximum number of badge rows.
+* **FileName:** The filename whereby players' badges are mirrored from UserConfig.json and stored.
+* **MaxBadgeRows:** The maximum number of badge rows.
 
 ***
 
 **Credits**  
-**FileName:** The filename whereby players' credits are stored.
+* **FileName:** The filename whereby players' credits are stored.
 
 ***
 
 **Levels**  
-**FileName:** The filename whereby players' Experience Points (XP) and Levels are stored.
+* **FileName:** The filename whereby players' Experience Points (XP) and Levels are stored.
 
 # Config: Notification
 ## JSON File
@@ -159,6 +159,7 @@ The default json config for the player leveling system should look like this
 ## Description
 ### General
 **ConfigDebug:** Specify if configuration file should be checked prior to initialisation. Set false for increased performance  
+
 **AwardedWhen:**  
 * **Disconnected:** Specify if players who disconnect mid-game will be awarded credits  
 * **MapChange:** Specify if players in playing teams will be awarded credits when map changes  
@@ -166,6 +167,12 @@ The default json config for the player leveling system should look like this
 * **GameEnds:** Specify if players in playing teams will be awarded credits when game ends. This should always be true.  
 
 ### Player
+**XPFormula**  
+* **MaximumAwardedPerRound:** Specify the maximum XP can a player earned in a round. Used for balancing purposes.  
+* **Formula**
+* * **Credits** Indicate if XP should be drawn from players' total credits. Used when XP will be following the formula used to award credits.
+* * **Time**
+
 
 ### Commander
 
