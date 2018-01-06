@@ -1,3 +1,5 @@
+![](https://github.com/tsKenneth/ShineCredits/blob/master/preview.jpg)
+
 Welcome to the ShineCredits wiki!
 
 ## Mod Configurations:
