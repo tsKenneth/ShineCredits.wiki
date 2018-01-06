@@ -4,6 +4,7 @@ For fields with nil, they will not be shown in the .json file. If you need to sp
 # BaseConfigs
 ## JSON Settings
 The default json configuration for the models used in the mod should look like this
+
     BaseConfigs = {
         Badges = {
             FileName = "ShineCredits_PlayerBadges.json",
