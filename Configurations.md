@@ -168,22 +168,22 @@ The default json config for the player leveling system should look like this
 
 ### Player
 **XPFormula**  
-* **MaximumAwardedPerRound:** Specify the maximum XP can a player earned in a round. Used for balancing purposes.  
+* **MaximumAwardedPerRound:** Specify the maximum player XP can a player earned in a round. Used for balancing purposes.  
 * **Formula**
-  * **Credits** Indicate if XP should be drawn from players' total credits. Used when XP will be following the formula used to award credits.
+  * **Credits** Indicate if player XP should be drawn from players' total credits. Used when XP will be following the formula used to award credits.
   * **Time**
-    * **XPPerMinute:** Specify how much XP is awarded per minute of playtime.  
+    * **XPPerMinute:** Specify how much player XP is awarded per minute of playtime.  
   * **Score**
-    * **XPPerScore:** Specify how much XP is awarded per score earned.  
-    * **XPPerKill:** Specify how much XP is awarded per kill.  
-    * **XPPerAssist:** Specify how much XP is awarded per assist.   
+    * **XPPerScore:** Specify how much player XP is awarded per score earned.  
+    * **XPPerKill:** Specify how much player XP is awarded per kill.  
+    * **XPPerAssist:** Specify how much player XP is awarded per assist.   
   * **Multipliers**
-    * **Victory:** Specify how much the players' XP are multiplied if their team is victorious.  
+    * **Victory:** Specify how much the players' player XP are multiplied if their team is victorious.  
 
 ***
 
 **NextLevelFormula**
-* **MaximumLevel:** Designate the maximum level a player can attain. Corresponds with the number of badges used to represent each levels.   
+* **MaximumLevel:** Designate the maximum player level a player can attain. Corresponds with the number of badges used to represent each levels.   
 * **Formula:** Specify the mathematical formula used to determine the XP required for the next level. Use x to represent the level in question. For example: "x^2" - level 1 requires 1^2 = 1 XP, level 2 requires 2^2 = 4 XP so on and so forth.
 
 ***
@@ -191,41 +191,46 @@ The default json config for the player leveling system should look like this
 **Badges**
 * **BadgeRow:** Specifies the row where the player level badge will be inserted at.
 * **BadgeOrder:**
-  * **LevelBadgeNamePrefix:** String that precedes the Level number  
+  * **LevelBadgeNamePrefix:** String that precedes the level number  
 _Example - "level" would mean the badge name is "level1" for level 1 badge_  
 _Leave nil to not use prefixes_  
-  * **LevelBadgeNameSuffix:** String that follows the Level number  
+  * **LevelBadgeNameSuffix:** String that follows the level number  
 Example - "level" would mean the badge name is "1level" for level 1 badge._  
 _Leave nil to not use suffixes_  
   * **CustomRankOrder:** Specify the badges used in the order of  
 _Example - {"heart", "weed", ... , "unicorn"}, where the leftmost badge is for level 1_  
 _Leave nil to use the sequence generated using the parameters_  
+
+***
+
+**Notifications**  
+* **LevelChange:** Specify the message to be shown to the player when their player level increases
 
 ### Commander
 **XPFormula**  
-* **MaximumAwardedPerRound:** Specify the maximum XP can a player earned in a round. Used for balancing purposes.  
+* **MaximumAwardedPerRound:** Specify the maximum commander XP can a player earned in a round. Used for balancing purposes.  
 * **Formula**
-  * **Credits** Indicate if XP should be drawn from players' total credits. Used when XP will be following the formula used to award credits.
+  * **Credits** Indicate if commander XP should be drawn from players' total credits. Used when commander XP will be following the formula used to award credits.
   * **Time**
-    * **XPPerMinute:** Specify how much XP is awarded per minute of playtime.  
+    * **XPPerMinute:** Specify how much commander XP is awarded per minute of playtime.  
   * **Multipliers**
-    * **Victory:** Specify how much the players' XP are multiplied if their team is victorious.  
+    * **Victory:** Specify how much the players' commander XP are multiplied if their team is victorious.  
 
 ***
 
 **NextLevelFormula**
-* **MaximumLevel:** Designate the maximum level a player can attain. Corresponds with the number of badges used to represent each levels.   
-* **Formula:** Specify the mathematical formula used to determine the XP required for the next level. Use x to represent the level in question. For example: "x^2" - level 1 requires 1^2 = 1 XP, level 2 requires 2^2 = 4 XP so on and so forth.
+* **MaximumLevel:** Designate the maximum commander level a player can attain. Corresponds with the number of badges used to represent each levels.   
+* **Formula:** Specify the mathematical formula used to determine the commander XP required for the next level. Use x to represent the level in question. For example: "x^2" - level 1 requires 1^2 = 1 XP, level 2 requires 2^2 = 4 XP so on and so forth.
 
 ***
 
 **Badges**
-* **BadgeRow:** Specifies the row where the player level badge will be inserted at.
+* **BadgeRow:** Specifies the row where the commander level badge will be inserted at.
 * **BadgeOrder:**
-  * **LevelBadgeNamePrefix:** String that precedes the Level number  
+  * **LevelBadgeNamePrefix:** String that precedes the level number  
 _Example - "level" would mean the badge name is "level1" for level 1 badge_  
 _Leave nil to not use prefixes_  
-  * **LevelBadgeNameSuffix:** String that follows the Level number  
+  * **LevelBadgeNameSuffix:** String that follows the level number  
 Example - "level" would mean the badge name is "1level" for level 1 badge._  
 _Leave nil to not use suffixes_  
   * **CustomRankOrder:** Specify the badges used in the order of  
@@ -234,5 +239,10 @@ _Leave nil to use the sequence generated using the parameters_
 
 ***
 
-**Permissions**
-* **SuspendLevelingForGroup:** Specify groups where players in the group are suspended from leveling. Set nil to disable  
+**Notifications**  
+* **LevelChange:** Specify the message to be shown to the player when their commander level increases
+
+### Permissions
+* **SuspendLevelingForGroup:** Specify groups where players in the group are suspended from leveling. Set nil to disable
+
+  
