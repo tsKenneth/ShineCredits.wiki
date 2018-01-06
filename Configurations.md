@@ -33,6 +33,54 @@ The default json configuration for the models used in the mod should look like t
 **Levels**  
 * **FileName:** The filename whereby players' Experience Points (XP) and Levels are stored.
 
+# Config:CreditsAwarding
+## JSON File
+The default json config for the credits awarding system should look like this
+
+    CreditsAwarding = {
+        Enabled = true,
+        ConfigDebug = true,
+        AwardedWhen = {
+            Disconnected = true,
+            MapChange = true,
+            LeaveTeam = true,
+            GameEnds = true
+        },
+        Player = {
+            Enabled = true,
+            CreditsFormula = {
+                MaximumAwardedPerRound = 500,
+                Formula = {
+                    Time = {
+                        CreditsPerMinute = 1
+                    },
+                    Score = {
+                        CreditsPerScore = 0.1,
+                        CreditsPerKill = 1,
+                        CreditsPerAssist = 0.5
+                    },
+                    Multipliers = {
+                        Victory = 1.2
+                    }
+                }
+            },
+            Notifications = {
+                CreditsAwarded = "%s credits awarded!"
+            }
+        },
+        Permissions = {
+            SuspendCreditsForGroups = {}
+        },
+        Commands = {
+            SetCredits = {Console  = "sh_setcredits", Chat = "setcredits"},
+            ViewCredits = {Console  = "sh_viewcredits", Chat = "viewcredits"},
+            AddCredits = {Console  = "sh_addcredits", Chat = "addcredit"}
+        }
+    }
+
+## Description
+
+
 # Config: Notification
 ## JSON File
 The default json config for the notification system should look like this
