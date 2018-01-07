@@ -2,6 +2,7 @@
 For fields with nil, they will not be shown in the .json file. If you need to specify value in the field, add the field name followed by the value.
 
 # BaseConfigs
+The base configurations determines the behaviour of models (i.e. shared entities that might be used by many subsystems)
 ## JSON File
 The default json configuration for the models used in the mod should look like this
 
@@ -40,12 +41,6 @@ The default json config for the credits awarding system should look like this
     CreditsAwarding = {
         Enabled = true,
         ConfigDebug = true,
-        AwardedWhen = {
-            Disconnected = true,
-            MapChange = true,
-            LeaveTeam = true,
-            GameEnds = true
-        },
         Player = {
             Enabled = true,
             CreditsFormula = {
@@ -118,12 +113,6 @@ The default json config for the player leveling system should look like this
     Levelling = {
         Enabled = true,
         ConfigDebug = true,
-        AwardedWhen = {
-            Disconnected = true,
-            MapChange = true,
-            LeaveTeam = true,
-            GameEnds = true
-        },
         Player = {
             Enabled = true,
             XPFormula = {
@@ -207,12 +196,6 @@ The default json config for the player leveling system should look like this
 ## Description
 ### General
 **ConfigDebug:** Specify if configuration file should be checked prior to initialisation. Set false for increased performance  
-
-**AwardedWhen:**  
-* **Disconnected:** Specify if players who disconnect mid-game will be awarded credits  
-* **MapChange:** Specify if players in playing teams will be awarded credits when map changes  
-* **LeaveTeam:** Specify if players who leaves the playing teams will be awarded credits  
-* **GameEnds:** Specify if players in playing teams will be awarded credits when game ends. This should always be true.  
 
 ### Player
 **XPFormula**  
