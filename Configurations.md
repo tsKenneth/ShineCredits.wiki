@@ -8,7 +8,7 @@ The model configurations determines the behaviour of models (i.e. shared entitie
 ## JSON File
 The default json configuration for the models used in the mod should look like this
 
-    BaseConfigs = {
+    ModelConfigs = {
         Badges = {
             FileName = "ShineCredits_PlayerBadges.json",
             MaxBadgeRows = 8
