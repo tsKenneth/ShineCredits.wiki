@@ -209,7 +209,7 @@ The default json config for the player leveling system should look like this
     * **XPPerKill:** Specify how much player XP is awarded per kill.  
     * **XPPerAssist:** Specify how much player XP is awarded per assist.   
   * **Multipliers**
-    * **Victory:** Specify how much the players' player XP are multiplied if their team is victorious.  
+    * **Victory:** Specify how much the players' player XP are multiplied if their team is victorious. Set value to be 1 to give no bonus credits for victory.  
 
 ***
 
@@ -245,7 +245,7 @@ _Leave nil to use the sequence generated using the parameters_
   * **Time**
     * **XPPerMinute:** Specify how much commander XP is awarded per minute of playtime.  
   * **Multipliers**
-    * **Victory:** Specify how much the players' commander XP are multiplied if their team is victorious.  
+    * **Victory:** Specify how much the players' commander XP are multiplied if their team is victorious. Set value to be 1 to give no bonus credits for victory.  
 
 ***
 
