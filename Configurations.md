@@ -1,8 +1,8 @@
 # General Notes
 For fields with nil, they will not be shown in the .json file. If you need to specify value in the field, add the field name followed by the value.
 
-# BaseConfigs
-The base configurations determines the behaviour of models (i.e. shared entities that might be used by many subsystems)
+# ModelConfigs
+The model configurations determines the behaviour of models (i.e. shared entities that might be used by many subsystems)  Models cannot be disabled and will always be loaded.
 ## JSON File
 The default json configuration for the models used in the mod should look like this
 
