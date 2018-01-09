@@ -63,19 +63,6 @@ The default json configuration for the storage used in the mod should look like 
     * **FileName:** The filename whereby players' credits are stored  
   * **Levels**  
     * **FileName:** The filename whereby players' levels are stored  
-  
-
-
-
-***
-
-**Credits**  
-* **FileName:** The filename whereby players' credits are stored.
-
-***
-
-**Levels**  
-* **FileName:** The filename whereby players' Experience Points (XP) and Levels are stored.
 
 # Config:CreditsAwarding
 ## JSON File
