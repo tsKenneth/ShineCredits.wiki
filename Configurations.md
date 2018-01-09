@@ -1,30 +1,71 @@
 # General Notes
 For fields with nil, they will not be shown in the .json file. If you need to specify value in the field, add the field name followed by the value.
 
-# ModelConfigs
-The model configurations determines the behaviour of models (i.e. shared entities that might be used by many subsystems)  
+# Storage
+Configures how data on players are stored. Webserver option is not implemented yet.
 
-**Models cannot be disabled and will always be loaded.**
 ## JSON File
-The default json configuration for the models used in the mod should look like this
+The default json configuration for the storage used in the mod should look like this
 
-    ModelConfigs = {
-        Badges = {
-            FileName = "ShineCredits_PlayerBadges.json",
-            MaxBadgeRows = 8
+    Storage = {
+        Mode = "Files",
+        Files = {
+            Directory = "config://shine/shinecredits/"
         },
-        Credits = {
-            FileName = "ShineCredits_PlayerCredits.json"
+        WebServer = {
+            Host = nil,
+            Method = nil,
+            Password = nil
         },
-        Levels = {
-            FileName = "ShineCredits_PlayerLevels.json"
-        }
+        Models = {
+            Badges = {
+                Enabled = true,
+                FileName = "ShineCredits_PlayerBadges.json",
+                MaxBadgeRows = 8
+            },
+            Credits = {
+                Enabled = true,
+                FileName = "ShineCredits_PlayerCredits.json"
+            },
+            Levels = {
+                Enabled = true,
+                FileName = "ShineCredits_PlayerLevels.json"
+            }
+        },
+        RedemptionMenus = {
+            BadgesMenu = {
+                Enabled = true,
+                FileName = "ShineCredits_BadgesMenu.json"
+            }
+        },
     }
 
 ## Descriptions
-**Badges**  
-* **FileName:** The filename whereby players' badges are mirrored from UserConfig.json and stored.
-* **MaxBadgeRows:** The maximum number of badge rows.
+**Storage**  
+* **Mode:** Specify which mode of storage will the system be utilising.  
+
+***
+
+* **Files:**
+  * **Directory:** Specify the directory where the files will be stored in.  
+
+***
+
+* **WebServer:** Not implemented yet.  
+
+***
+
+* **Models:** Models are files that are shared by multiple subsystems. It is dissuaded to disable these dependencies.
+  * **Badges**  
+    * **FileName:** The filename whereby players' badges are mirrored from UserConfig.json and stored.  
+    * **MaxBadgeRows:** The maximum number of badge rows.  
+  * **Credits**  
+    * **FileName:** The filename whereby players' credits are stored  
+  * **Levels**  
+    * **FileName:** The filename whereby players' levels are stored  
+  
+
+
 
 ***
 
