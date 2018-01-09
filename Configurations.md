@@ -1,7 +1,7 @@
 # General Notes
 For fields with nil, they will not be shown in the .json file. If you need to specify value in the field, add the field name followed by the value.
 
-# Storage
+# General - Storage
 Configures how data on players are stored. Webserver option is not implemented yet.
 
 ## JSON File
@@ -64,7 +64,7 @@ The default json configuration for the storage used in the mod should look like 
   * **Levels**  
     * **FileName:** The filename whereby players' levels are stored  
 
-# Config:CreditsAwarding
+# Controller - CreditsAwarding
 ## JSON File
 The default json config for the credits awarding system should look like this
 
@@ -105,38 +105,7 @@ The default json config for the credits awarding system should look like this
 
 ## Description
 
-
-# Config: Notification
-## JSON File
-The default json config for the notification system should look like this
-
-    Notification =
-    {
-            Enabled = true,
-            Message = {
-                Default = "",
-                MessageRGB = {255,255,255}
-            },
-            Sender = {
-                DefaultName = "[Shine Credits]",
-                NameRGB = {255,20,30}
-            }
-
-        }
-    }
-
-## Description
-**Message**  
-* **Default:** The default text to display in any message  
-* **MessageRGB:** The default color of any chat message sent (Values are in {Red,Green,Blue})
-
-***
-
-**Sender**  
-* **DefaultName** The default name of the sender of any chat message sent. Used to identify the mod owner.  
-* **NameRGB:** The default color of the name of the sender (Values are in {Red,Green,Blue})
-
-# Config: Leveling
+# Controller - Leveling
 ## JSON File
 The default json config for the player leveling system should look like this
 
@@ -306,4 +275,33 @@ _Leave nil to use the sequence generated using the parameters_
 ### Permissions
 * **SuspendLevelingForGroup:** Specify groups where players in the group are suspended from leveling. Set nil to disable
 
+# Utility - Notification
+## JSON File
+The default json config for the notification system should look like this
+
+    Notification =
+    {
+            Enabled = true,
+            Message = {
+                Default = "",
+                MessageRGB = {255,255,255}
+            },
+            Sender = {
+                DefaultName = "[Shine Credits]",
+                NameRGB = {255,20,30}
+            }
+
+        }
+    }
+
+## Description
+**Message**  
+* **Default:** The default text to display in any message  
+* **MessageRGB:** The default color of any chat message sent (Values are in {Red,Green,Blue})
+
+***
+
+**Sender**  
+* **DefaultName** The default name of the sender of any chat message sent. Used to identify the mod owner.  
+* **NameRGB:** The default color of the name of the sender (Values are in {Red,Green,Blue})
   
