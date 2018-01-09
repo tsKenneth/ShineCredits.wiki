@@ -1,3 +1,3 @@
-Quick Links
+# Quick Links
 
-[https://github.com/tsKenneth/ShineCredits/wiki/Configurations](Configurations)
+[Configurations](https://github.com/tsKenneth/ShineCredits/wiki/Configurations)
