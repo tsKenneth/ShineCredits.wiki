@@ -1,3 +1,3 @@
-# Table of Contents
+Quick Links
 
-[https://github.com/tsKenneth/ShineCredits/wiki/Configurations#controller---creditsawarding](Controller - Credits Awarding)
+[https://github.com/tsKenneth/ShineCredits/wiki/Configurations](Configurations)
